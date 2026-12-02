@@ -1,9 +1,13 @@
-const Home=()=>{
+const Home = () => {
   return (
-    <div>
-      <h1 className="bg-black text-white p-4 w-full h-screen text-2xl flex items-center justify-center">Welcome to the Home Page</h1>
+    <div className="w-full h-screen flex flex-col items-center justify-center gap-6">
+      <h1 className="text-black text-2xl">
+        Welcome to the Home Page
+      </h1>
+
+      
     </div>
   );
-}
+};
 
 export default Home;
